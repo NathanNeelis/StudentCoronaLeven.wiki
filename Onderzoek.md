@@ -103,7 +103,7 @@ Opstart na vakantieperiode
 Het aantal check-ins was op 14 juli nog verder gestegen vergeleken met de dinsdag ervoor, die dag waren er 1,77 miljoen check-ins. Op dinsdag 21 juli nam het aantal check-ins weer af. Dit kwam onder andere door de school- en bouwvakvakanties. Het aantal check-ins lag die dag 55 procent lager dan op een vergelijkbare dinsdag in 2019. Op dinsdag 25 augustus, bij het aflopen van de zomervakanties, waren er 1,95 miljoen check-ins, het hoogste aantal tot die dag. Dit is 32 procent lager dan op een vergelijkbare dinsdag in 2019.   
 <img src="https://user-images.githubusercontent.com/55492381/104840177-08d6dd00-58c6-11eb-8b65-0fd48bc06263.png" width="400">
 
-## Conclusie
+## Conclusie inzichten studenten
 Er zijn veel inzichten die betrekking hebben op studenten. Maar ik merk dat het wel even zoeken is. Veel inzichten zijn algemeen, en zullen we zelf moeten betrekken op het leven van de student tijdens de Corona Crisis.
 
 # Samenvatting alle CBS inzichten die interessant kunnen zijn voor studenten
@@ -145,7 +145,5 @@ Hieronder is per CBS categorie de meest interessante inzichten samengevat die ev
 * De afname van betaald werkende jongeren van 15 tot 25 jaar was in Februari 1.4 miljoen. De sluiting van de horeca is de grootste reden van deze daling.
 * ICT’ers van het hoogste beroepsniveau 4 deden in het tweede kwartaal van 2020 het vaakst werk vanuit huis.
 
-## Conclusie
+## Conclusie samenvatting
 Per rubriek zijn er genoeg interessante inzichten die iets te maken zouden kunnen hebben met het leven van de Student tijdens de Corona crisis. De vervolg stap zou nu zijn om een verhaal te maken van deze inzichten.  
-
-# 
