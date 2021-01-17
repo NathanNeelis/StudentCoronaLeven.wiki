@@ -1,6 +1,6 @@
 ### [:earth_americas: Live website](https://nathanneelis.github.io/StudentCoronaLeven/index.html)  
-## [Debrief](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Debrief)  
-## [Onderzoek](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek)
+### [:page_facing_up: Debrief](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Debrief)  
+### [:mag: Onderzoek](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek)
 > [Intro](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#intro)  
 > [Eerste inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#eerste-inzichten-cbs)  
 > [conclusie eerste inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-en-richting-na-eerste-inzichten)  
@@ -8,3 +8,4 @@
 > [Conclusie inzichten studenten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-inzichten-studenten)  
 > [Samenvatting inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#samenvatting-alle-cbs-inzichten-die-interessant-kunnen-zijn-voor-studenten)  
 > [Conclusie inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-samenvatting)  
+### [:paintbrush: Concept]()  
