@@ -8,4 +8,12 @@
 > [Conclusie inzichten studenten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-inzichten-studenten)  
 > [Samenvatting inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#samenvatting-alle-cbs-inzichten-die-interessant-kunnen-zijn-voor-studenten)  
 > [Conclusie inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-samenvatting)  
-### [:paintbrush: Concept]()  
+### [:paintbrush: Concept](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept)  
+[Tijdlijn - Dagboek](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#tijdlijn--dagboek)  
+[Iteratie Concept 1](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#iteratie-concept-1)  
+[Feedback](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#feedback-time)  
+[Iteratie Concept 2](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#iteratie-concept-2)  
+[Feedback](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#feedback-concept-2)  
+[Iteratie Concept 3](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#iteratie-concept-3)  
+[Feedback](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#feedback-concept-3)  
+[Iteratie Concept 4]() -- todo  
