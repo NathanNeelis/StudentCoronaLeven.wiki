@@ -4,6 +4,6 @@
 [Eerste inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#eerste-inzichten-cbs)  
 [conclusie eerste inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-en-richting-na-eerste-inzichten)  
 [Inzichten studenten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#inzichten-gespecificeerd-op-studenten)  
-[Conclusie inzichten studenten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie)  
+[Conclusie inzichten studenten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-inzichten-studenten)  
 [Samenvatting inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#samenvatting-alle-cbs-inzichten-die-interessant-kunnen-zijn-voor-studenten)  
-[Conclusie inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-1)  
+[Conclusie inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-samenvatting)  
