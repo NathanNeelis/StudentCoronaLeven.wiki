@@ -1,4 +1,4 @@
-[debrief]()  
+## [debrief](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Debrief)  
 ## [Onderzoek](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek)
 [Intro](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#intro)  
 [Eerste inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#eerste-inzichten-cbs)  
