@@ -31,8 +31,22 @@ Dit concept geeft links de 'algemene' datavisual weer met een kop en een intro t
 
 
 Dit concept hebben voor ons feedback moment wat verder uitgewerkt in Adobe XD. En zag er als volgt uit:  
+![Web 1920 – 11](https://user-images.githubusercontent.com/55492381/104844235-57d54000-58cf-11eb-85a8-51d2634a6639.png)  
 
 
-## Feedback
-Op dit concept kregen we veel positieve feedback. 
+## Feedback concept 2
+Op dit concept kregen we veel positieve feedback. Zowel JanJaap als In60Seconds waren enthousiast over de progressie die we hadden gemaakt en over de richting waar ons heen ging. Onze feedback was voornamelijk over de vormgeving en dit gaan we aanpassen in de volgende iteratie.
+
+## Iteratie concept 3
+Justin, Denise en Arthur hebben op deze iteratie een enorme update op de vormgeving gedaan. Aan de hand van deze designs ben ik ook alvast begonnen met coderen. Het design ziet er nu als volgt uit:  
+![Web 1920 – 24](https://user-images.githubusercontent.com/55492381/104844276-a551ad00-58cf-11eb-9aa3-3e082ea9b867.png)  
+
+## Feedback concept 3
+De vormgeving begint er al goed uit te zien. Maar we moeten ons vooral nog gaan focussen op de datavisualisaties.  
+Welk verhaal wil je precies vertellen? En hoe vertaal je dit in een visual?  
+Ook de berichten gaan we updaten. Onze berichten zijn nu vrij formeel en lang geschreven maar JanJaap gaf ons de feedback hier meer een Whatsapp gesprek van te maken.  
+Ook de titels en intro texten zijn te lang en geven eigenlijk elke keer al de conclusie weg. Deze moeten spannend zijn en uitlokken om te lezen.  
+Maar de conclusie moet uiteindelijk wel terug komen in de datavisualisatie, want het moet wel duidelijk zijn wat we willen vertellen.
+
+
 
