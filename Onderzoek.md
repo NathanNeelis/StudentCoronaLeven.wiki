@@ -10,7 +10,7 @@ Wie heeft er allemaal met Corona te maken en welke gevolgen heeft dit gehad?
 ![Schermafbeelding 2021-01-17 om 12 31 17](https://user-images.githubusercontent.com/55492381/104839206-e8a41f80-58bf-11eb-99d9-748db100268d.png)
 
 
-## Eerste inzichten [CBS](https://www.cbs.nl/nl-nl/dossier/cbs-cijfers-coronacrisis)
+# Eerste inzichten [CBS](https://www.cbs.nl/nl-nl/dossier/cbs-cijfers-coronacrisis)
 We zijn individueel inzichten gaan verzamelen op de Corona pagina van het CBS.  
 Deze inzichten hebben we met elkaar gesproken zodat een ieder op de hoogte was van de inhoud van deze webpagina.  
 Hieronder de inzichten die ik zelf gevonden heb op de CBS pagina.  
@@ -64,7 +64,7 @@ Na alle inzichten gezamenlijk behandeld te hebben viel het ons op dat er maar we
 Omdat wij allemaal in hetzelfde situatie zitten, willen wij graag onze situatie duidelijk maken aan de gebruikers.
 > Op dit moment kiezen wij een richting om het leven van de student tijdens de Corona crisis inzichtelijk te maken.
 
-## Inzichten gespecificeerd op Studenten
+# Inzichten gespecificeerd op Studenten
 We zijn terug gegaan naar de CBS website en we zijn inzichten gaan zoeken die met studenten te maken kunnen hebben.  
 Dus met welk van de CBS onderwerpen kunnen wij het leven van de student in Corona crisis vertellen?  
 Hieronder wederom mijn inzichten. De inzichten van mijn teamleden zijn te lezen in het MiroBoard.  
@@ -102,3 +102,50 @@ Wat betekent dit voor de student? Want hier valt o.a. de Horeca volgens mij onde
 Opstart na vakantieperiode  
 Het aantal check-ins was op 14 juli nog verder gestegen vergeleken met de dinsdag ervoor, die dag waren er 1,77 miljoen check-ins. Op dinsdag 21 juli nam het aantal check-ins weer af. Dit kwam onder andere door de school- en bouwvakvakanties. Het aantal check-ins lag die dag 55 procent lager dan op een vergelijkbare dinsdag in 2019. Op dinsdag 25 augustus, bij het aflopen van de zomervakanties, waren er 1,95 miljoen check-ins, het hoogste aantal tot die dag. Dit is 32 procent lager dan op een vergelijkbare dinsdag in 2019.   
 <img src="https://user-images.githubusercontent.com/55492381/104840177-08d6dd00-58c6-11eb-8b65-0fd48bc06263.png" width="400">
+
+## Conclusie
+Er zijn veel inzichten die betrekking hebben op studenten. Maar ik merk dat het wel even zoeken is. Veel inzichten zijn algemeen, en zullen we zelf moeten betrekken op het leven van de student tijdens de Corona Crisis.
+
+# Samenvatting alle CBS inzichten die interessant kunnen zijn voor studenten
+Hieronder is per CBS categorie de meest interessante inzichten samengevat die eventueel iets met studenten te maken kunnen hebben.  
+
+### Samenvatting Inzichten Sociale Gevolgen
+* Ruim een derde van de jongvolwassenen beoefent normaliter een sport die nu verboden is
+* Het aantal Nederlanders dat in het tweede kwartaal van 2020 op vakantie ging was 65 procent lager dan in het tweede kwartaal van 2019
+* Van de jongeren (15 tot 25 jaar) heeft 96 procent minstens wekelijks contact met vrienden, tegen iets minder dan 70 procent van de 55-plussers.
+* Alleenstaanden en alleenstaande ouders voelen zich vaker eenzaam dan paren en thuiswonende kinderen.
+* Een derde van de 75-plussers voelt zich enigszins eenzaam en 9 procent van hen voelt zich sterk eenzaam.
+* 75-plussers hebben het vaakst geen internettoegang thuis.
+* 17 duizend Nederlanders zonder internet thuis hebben kinderen in de leeftijd van 5 tot 13 jaar.
+
+### Samenvatting inzichten Regionale gevolgen
+* Een kleine dalen in de arbeidsdeelname tijdens corona in vergelijking met 2019. Utrecht heeft de hoogste arbeidsparticipatie (71.8%) en het laagste zijn Groningen en Limburg (65,7%).
+* De spanning op de arbeidsmarkt neemt goed toe in 2019, het gaat steeds meer de goede kant op tot 2020 de Corona erbij komt kijken. Je ziet een flinke daling en lijken op in eind eerste kwartaal / ergens 2de kwartaal 2020 op hetzelfde niveau te zitten als begin 2017
+
+### Samenvatting inzichten Medische gevolgen
+* Het ziekte verzuim is iets toegenomen in het eerste kwartaal van 2020, begin van de corona crisis. Maar niet schokkend aan de cijfers te zien. In het tweede kwartaal van 2020 stabiliseert dit alweer.
+
+### Samenvatting Inzichten Productvoorzieningen
+* In het derde kwartaal van 2020 gaven Nederlandse consumenten 38,1 procent meer uit aan Nederlandse webwinkels dan in hetzelfde kwartaal een jaar eerder.
+* In het tweede kwartaal was dit nog 55 procent meer, de hoogste groei tot nu toe gemeten.
+* De omzet van pure webwinkels in Nederland was in het tweede kwartaal 45 procent hoger dan een jaar eerder.
+* Bij de Nederlandse multichannelers was de online-omzet in deze periode 68 procent hoger.
+* Er zijn 37% meer uitgaves in Europese online webshop in 2020 dan in het voorgaande jaar.
+* Consumenten besteden in 2020 minder geld (6,9%) aan diensten zoals het theater of de sportschool, maar juist meer (2,8%) aan voeding en genotsmiddelen. (Justin)
+
+### Samenvatting Inzichten Beïnvloeding Mobiliteit
+* Op het dieptepunt waren er in 2020 tot 90% minder OV check-ins dan het vorige jaar.
+
+### Samenvatting Inzichten Gevolgen Arbeid & Inkomsten
+* Wanneer het zelfstandigeninkomen drie maanden wegvalt, zou het huishoudensinkomen van rond 30 procent van de zelfstandigen in de sectoren vervoer en opslag, en horeca onder de drempel terecht komen.
+* Bijna 4 op de 10 werkenden werkten vorig jaar thuis
+* De hoogste percentages thuiswerkers waren te vinden onder overheidsbestuurders, managers ICT en beleidsadviseurs.
+* Thuiswerken is het meest gebruikelijk in de Randstad en in andere stedelijke gebieden, waar de verkeersdrukte het grootst is.
+* Het aantal huishouden dat hun spaartegoeden of schulden moeten maken is in 2020 vergelijkbaar met 2019
+* De afname van betaald werkende jongeren van 15 tot 25 jaar was in Februari 1.4 miljoen. De sluiting van de horeca is de grootste reden van deze daling.
+* ICT’ers van het hoogste beroepsniveau 4 deden in het tweede kwartaal van 2020 het vaakst werk vanuit huis.
+
+## Conclusie
+Per rubriek zijn er genoeg interessante inzichten die iets te maken zouden kunnen hebben met het leven van de Student tijdens de Corona crisis. De vervolg stap zou nu zijn om een verhaal te maken van deze inzichten.  
+
+# 
