@@ -22,3 +22,5 @@
 > [Frameworks](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Code#frameworks)  
 > [Libraries](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Code#libraries)  
 > [Code challenges](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Code#code-challenges)  
+### [:tada: Design Rationale](https://www.notion.so/Design-Rationale-16cd8fc9d4b043a39b3f7d0cfaced2f6)  
+### [:book: Fysiek product](https://www.yumpu.com/nl/document/read/65230864/hetcoronadagboek)  
