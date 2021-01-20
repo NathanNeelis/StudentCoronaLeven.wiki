@@ -1,4 +1,5 @@
-### [:earth_americas: Live website](https://nathanneelis.github.io/StudentCoronaLeven/index.html)  
+### [:earth_americas: Live website](https://nathanneelis.github.io/StudentCoronaLeven/index.html) 
+![website](https://user-images.githubusercontent.com/55492381/105157510-542efc80-5b0d-11eb-9b48-b6e543e538f9.gif) 
 ### [:page_facing_up: Debrief](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Debrief)  
 ### [:mag: Onderzoek](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek)
 > [Intro](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#intro)  
