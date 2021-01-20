@@ -49,4 +49,7 @@ Ook de titels en intro texten zijn te lang en geven eigenlijk elke keer al de co
 Maar de conclusie moet uiteindelijk wel terug komen in de datavisualisatie, want het moet wel duidelijk zijn wat we willen vertellen.
 
 
-
+## Feedback concept 4 (Def)
+Nu alle iteraties op stories en vormgeving is dit ons concept geworden.  
+Hieronder de afbeelding uit Adobe XD die ik ben gaan uitwerken in html/css/javascript.  
+![conceptv4](https://user-images.githubusercontent.com/55492381/105160284-59da1180-5b10-11eb-8e31-ba2a06942744.jpg)
