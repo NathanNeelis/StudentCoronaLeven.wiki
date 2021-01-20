@@ -1,1 +1,26 @@
-Welcome to the StudentCoronaLeven wiki!
+### [:earth_americas: Live website](https://nathanneelis.github.io/StudentCoronaLeven/index.html)  
+### [:page_facing_up: Debrief](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Debrief)  
+### [:mag: Onderzoek](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek)
+> [Intro](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#intro)  
+> [Eerste inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#eerste-inzichten-cbs)  
+> [conclusie eerste inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-en-richting-na-eerste-inzichten)  
+> [Inzichten studenten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#inzichten-gespecificeerd-op-studenten)  
+> [Conclusie inzichten studenten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-inzichten-studenten)  
+> [Samenvatting inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#samenvatting-alle-cbs-inzichten-die-interessant-kunnen-zijn-voor-studenten)  
+> [Conclusie inzichten](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Onderzoek#conclusie-samenvatting)  
+### [:paintbrush: Concept](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept)  
+> [Tijdlijn - Dagboek](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#tijdlijn--dagboek)  
+> [Iteratie Concept 1](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#iteratie-concept-1)  
+> [Feedback](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#feedback-time)  
+> [Iteratie Concept 2](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#iteratie-concept-2)  
+> [Feedback](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#feedback-concept-2)  
+> [Iteratie Concept 3](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#iteratie-concept-3)  
+> [Feedback](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Concept#feedback-concept-3)  
+> [Iteratie Concept 4]() -- todo  
+### [:desktop_computer: Code](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Code)  
+[Frameworks](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Code#frameworks)  
+[Libraries](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Code#libraries)  
+[Code challenges](https://github.com/NathanNeelis/StudentCoronaLeven/wiki/Code#code-challenges)  
+
+
+![website](https://user-images.githubusercontent.com/55492381/105157510-542efc80-5b0d-11eb-9b48-b6e543e538f9.gif)
